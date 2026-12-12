@@ -1,229 +1,192 @@
-﻿{
-    "generatedAt":  "2026-11-12T15:59:17Z",
-    "profile":  {
-                    "name":  "Scott Forest",
-                    "handle":  "critmaths",
-                    "organization":  "Critical Softworks / Intelligent Productions",
-                    "role":  "Systems, Cybersecurity \u0026 Full-Stack Software Engineer",
-                    "location":  "North Texas (Open to Remote \u0026 Hybrid)",
-                    "email":  "critmaths@gmail.com",
-                    "githubUrl":  "https://github.com/critmaths",
-                    "portfolioUrl":  "https://critmaths.github.io",
-                    "websiteUrl":  "https://criticalmaths.synergize.co"
-                },
-    "flagship":  [
-                     {
-                         "repo":  "omav-releases",
-                         "title":  "OmAV Security Suite",
-                         "subtitle":  "Precision Windows Antivirus, 6-Layer Active Defense \u0026 Multi-Peer WireGuard VPN",
-                         "category":  "rust-security",
-                         "featured":  true,
-                         "badge":  "Flagship Endpoint Security",
-                         "version":  "v0.9.0-beta",
-                         "language":  "Rust \u0026 Flutter",
-                         "stars":  1,
-                         "pushedAt":  "2026-11-09T19:37:20Z",
-                         "repoUrl":  "https://github.com/critmaths/omav-releases",
-                         "liveUrl":  "https://omavsecurity.wordpress.com/",
-                         "downloadUrl":  "https://github.com/critmaths/omav-releases/releases",
-                         "summary":  "Next-generation Windows endpoint protection combining multi-threaded Rust (Rayon) heuristic scanning, in-memory script de-obfuscation, YARA + AMSI behavioral hooks, decoy honeypot canary traps, and zero-log ChaCha20-Poly1305 WireGuard tunneling.",
-                         "highlights":  [
-                                            "Multi-threaded Rust 2021 core engine utilizing Rayon work-stealing parallelism for sub-second heuristic \u0026 SHA-256 signature sweeps",
-                                            "6-Layer Active Defense Matrix integrating YARA rule evaluation, Windows AMSI script inspection, and ransomware canary honeypots",
-                                            "Built-in multi-peer WireGuard VPN shield with ChaCha20-Poly1305 encryption and responsive Flutter 3.24 desktop telemetry UI"
-                                        ],
-                         "stack":  [
-                                       "Rust 2021",
-                                       "Rayon",
-                                       "Flutter 3.24",
-                                       "YARA + AMSI",
-                                       "WireGuard",
-                                       "ChaCha20-Poly1305",
-                                       "Win32 API"
-                                   ],
-                         "blueprint":  "[File / Process / Script Event]\n       |\n       +--\u003e Layer 1-2: Rust Rayon Parallel Scanner (SHA-256 + Entropy Heuristics)\n       +--\u003e Layer 3-4: YARA Pattern Engine + Windows AMSI In-Memory De-obfuscation\n       +--\u003e Layer 5:   Ransomware Canary Vault Traps (.omav_canary I/O Tripwire)\n       +--\u003e Layer 6:   Multi-Peer WireGuard Tunnel (ChaCha20-Poly1305 Zero-Log Shield)"
-                     },
-                     {
-                         "repo":  "grid-os",
-                         "title":  "GRID//OS - Cyber Desktop Shell",
-                         "subtitle":  "Futuristic Cyber-Tron / Matrix Desktop Shell \u0026 Parasitic Explorer.exe Optimizer",
-                         "category":  "realtime-ui",
-                         "featured":  true,
-                         "badge":  "Cyber Desktop \u0026 OS Ricing",
-                         "version":  "v2.8",
-                         "language":  "JavaScript \u0026 PowerShell Win32",
-                         "stars":  0,
-                         "pushedAt":  "2026-11-12T15:59:17Z",
-                         "repoUrl":  "https://github.com/critmaths/grid-os",
-                         "liveUrl":  "https://github.com/critmaths/grid-os",
-                         "downloadUrl":  "https://github.com/critmaths/grid-os/archive/refs/heads/main.zip",
-                         "summary":  "A next-generation cyberpunk desktop environment for Windows. Features real-time 3D Tron horizon grids, Katakana Matrix digital rain, polymorphic expanding icon pods, a borderless dissolving PowerShell terminal, and a Win32 EmptyWorkingSet kernel optimizer that trims explorer.exe RAM while running.",
-                         "highlights":  [
-                                            "Real-time 3D Tron horizon grid \u0026 Katakana Matrix rain with zero-GPU occlusion auto-sleep when other windows are maximized",
-                                            "Polymorphic smart nodes that expand into app launcher pods, live file explorers, WebAudio procedural synth tracks, and encrypted note scratchpads",
-                                            "EXPLORER//DIET engine with Win32 psapi.dll/kernel32.dll working-set trimming, 0.04ms kernel telemetry, and 0ms Hyper-Snap window animations",
-                                            "Borderless dissolving Matrix terminal connected directly to a live Windows PowerShell runspace with 192-bit cryptographic CSRF token isolation"
-                                        ],
-                         "stack":  [
-                                       "Win32 API",
-                                       "PowerShell 5.1+",
-                                       "HTML5 Canvas",
-                                       "Web Audio API",
-                                       "CSS3 Alpha Masks",
-                                       "psapi.dll",
-                                       "WebView2 / Edge"
-                                   ],
-                         "blueprint":  "[Windows Shell / Desktop Surface]\\n       |\\n       +--\u003e Win32 WorkerW / Progman Pinning (Lives directly behind standard apps)\\n       +--\u003e EXPLORER//DIET Kernel Engine (EmptyWorkingSet + Shell Hollowing)\\n       +--\u003e 60 FPS GPU-Accelerated 3D Tron Horizon Grid \u0026 Katakana Matrix Rain\\n       +--\u003e Polymorphic Smart Pods \u0026 Borderless Dissolving PowerShell Terminal"
-                     },
-                     {
-                         "repo":  "neighbornet",
-                         "title":  "NeighborNet - Sovereign Mesh Platform",
-                         "subtitle":  "Decentralized, Off-Grid Community Mesh Network on the Reticulum Stack",
-                         "category":  "distributed-mesh",
-                         "featured":  true,
-                         "badge":  "12 * Open-Source Mesh",
-                         "version":  "v1.0.0",
-                         "language":  "Rust \u0026 Dart",
-                         "stars":  12,
-                         "pushedAt":  "2026-10-26T11:45:04Z",
-                         "repoUrl":  "https://github.com/critmaths/neighbornet",
-                         "liveUrl":  "https://criticalmaths.synergize.co",
-                         "downloadUrl":  "https://github.com/critmaths/neighbornet/releases/tag/v1.0.0",
-                         "summary":  "Local-first, partition-tolerant community communications network operating without internet or central servers. Built with a native Rust cryptographic Reticulum core and a cross-platform Flutter UI.",
-                         "highlights":  [
-                                            "Asymmetric hierarchical topology separating always-on Raspberry Pi/PC transport relays from battery-constrained mobile leaf nodes",
-                                            "Reticulum Network Stack (RNS) cryptographic substrate with Ed25519 node identities, X25519 link encryption, and 128-bit destination hashes",
-                                            "Conflict-free store-and-forward replication powered by a cryptographically signed Directed Acyclic Graph (DAG)"
-                                        ],
-                         "stack":  [
-                                       "Rust",
-                                       "Reticulum (RNS)",
-                                       "Ed25519 / X25519",
-                                       "Signed DAG",
-                                       "Flutter / Dart",
-                                       "P2P Mesh",
-                                       "Raspberry Pi"
-                                   ],
-                         "blueprint":  "       [ISP / Municipal Backbone (Optional)]\n                        |\n          +-------------+-------------+\n   [Community Pi Relay]       [Community Pi Relay]  (Always-On Transport \u0026 DAG Store)\n       /          \\               /          \\\n  [Desktop]    [Mobile]      [Desktop]    [Mobile]  (Ed25519 Signed Leaf Nodes)"
-                     },
-                     {
-                         "repo":  "crit-mail-client-releases",
-                         "title":  "CritMail // SIGINT Terminal",
-                         "subtitle":  "Zero-JS Sandboxed, AES-256-GCM Encrypted Cross-Platform Email Client",
-                         "category":  "rust-security",
-                         "featured":  true,
-                         "badge":  "Cross-Platform Security",
-                         "version":  "v1.0.0",
-                         "language":  "Native Desktop",
-                         "stars":  0,
-                         "pushedAt":  "2026-10-17T21:13:04Z",
-                         "repoUrl":  "https://github.com/critmaths/crit-mail-client-releases",
-                         "liveUrl":  "https://github.com/critmaths/crit-mail-client-releases/releases/latest",
-                         "downloadUrl":  "https://github.com/critmaths/crit-mail-client-releases/releases/tag/v1.0.0",
-                         "summary":  "Ultra-fast, hack-proof email client for Windows, macOS, and Linux inspired by Winamp 3 monospace ergonomics and SIGINT command terminals. Hardware-backed credential storage and strict zero-JS message sandboxing.",
-                         "highlights":  [
-                                            "Hardware-bound credential protection combining OS DPAPI / keychain integration with local AES-256-GCM classified payload encryption",
-                                            "Strict zero-JS HTML sanitizer and tracking-pixel firewall eliminating remote beacon exfiltration across IMAP4 (993), POP3 (995), and SMTP (465)",
-                                            "Deterministic zero-rounded-corner monospace HUD engineered for rapid keyboard-first triage"
-                                        ],
-                         "stack":  [
-                                       "AES-256-GCM",
-                                       "Windows DPAPI",
-                                       "IMAP4 / SMTP / POP3",
-                                       "Zero-JS Sandbox",
-                                       "Windows / macOS / Linux"
-                                   ],
-                         "blueprint":  "[Incoming TLS Stream: IMAP4:993 / POP3:995]\n       |\n       +--\u003e Zero-JS DOM Sanitizer \u0026 Remote Pixel Firewall\n       +--\u003e Local Vault Storage (AES-256-GCM + OS DPAPI Hardware Key)\n       +--\u003e Monospace SIGINT Terminal Renderer (Zero External Network Calls)"
-                     },
-                     {
-                         "repo":  "WPSpamArmor",
-                         "title":  "CyberArmor (WPSpamArmor)",
-                         "subtitle":  "Zero-Cloud Layer-7 WAF, Browser Proof-of-Work \u0026 Honeypot Suite for WordPress",
-                         "category":  "web-security",
-                         "featured":  true,
-                         "badge":  "100% Local Privacy-First",
-                         "version":  "v1.0.0",
-                         "language":  "PHP \u0026 JS",
-                         "stars":  1,
-                         "pushedAt":  "2026-10-26T11:45:16Z",
-                         "repoUrl":  "https://github.com/critmaths/WPSpamArmor",
-                         "liveUrl":  "https://criticalmaths.synergize.co",
-                         "downloadUrl":  "https://github.com/critmaths/WPSpamArmor/releases/tag/v1.0.0",
-                         "summary":  "Enterprise-grade open-source security, firewall, and anti-spam suite for WordPress that eliminates CAPTCHAs and third-party cloud dependencies through client-side micro Proof-of-Work and HMAC time-gates.",
-                         "highlights":  [
-                                            "Client-side micro Proof-of-Work (PoW) challenge + HMAC-signed velocity time-gate (\u003c3s bot rejection) with zero user friction",
-                                            "Dynamic salted obfuscated honeypots and cache-proof REST token hydration compatible with aggressive full-page CDN caching",
-                                            "Lightweight Layer-7 WAF blocking SQLi, path traversal, and automated credential stuffing with 100% local GDPR compliance"
-                                        ],
-                         "stack":  [
-                                       "PHP 7.4+",
-                                       "WebCrypto PoW",
-                                       "HMAC-SHA256",
-                                       "Layer-7 WAF",
-                                       "WordPress REST API",
-                                       "Zero-Cloud GDPR"
-                                   ],
-                         "blueprint":  "[Client Submission] --\u003e [Cache-Proof REST Token Hydration]\n                              |\n                              +--\u003e 1. Browser Micro Proof-of-Work Verification\n                              +--\u003e 2. HMAC-Signed Velocity Time-Gate (\u003c3s Reject)\n                              +--\u003e 3. Dynamic Salted Honeypot + Layer-7 WAF Inspection"
-                     },
-                     {
-                         "repo":  "wp-headless-hub",
-                         "title":  "WP Headless Preview \u0026 Live Sync Hub",
-                         "subtitle":  "Cryptographic Draft Previews \u0026 Instant ISR Cache Revalidation for Next.js \u0026 Astro",
-                         "category":  "web-security",
-                         "featured":  false,
-                         "badge":  "Headless Architecture",
-                         "version":  "v1.0.0",
-                         "language":  "PHP \u0026 TypeScript",
-                         "stars":  0,
-                         "pushedAt":  "2026-10-12T14:21:04Z",
-                         "repoUrl":  "https://github.com/critmaths/wp-headless-hub",
-                         "liveUrl":  "https://github.com/critmaths/wp-headless-hub",
-                         "downloadUrl":  "https://github.com/critmaths/wp-headless-hub",
-                         "summary":  "Solves broken draft previews and stale CDN caches in decoupled WordPress architectures using short-lived SHA-256 HMAC tokens and asynchronous webhook revalidation.",
-                         "highlights":  [
-                                            "Generates 300-second TTL preview tokens signed with SHA-256 HMAC over post_id:user_id:expires",
-                                            "Constant-time signature verification (timingSafeEqual) on Next.js App Router and Astro endpoints to prevent timing side-channel attacks",
-                                            "Event-driven webhook dispatcher triggering instant on-demand ISR cache purging upon post publication or slug mutation"
-                                        ],
-                         "stack":  [
-                                       "PHP",
-                                       "Next.js",
-                                       "Astro",
-                                       "HMAC-SHA256",
-                                       "timingSafeEqual",
-                                       "On-Demand ISR",
-                                       "Webhooks"
-                                   ],
-                         "blueprint":  "[WP Gutenberg Editor] --\u003e HMAC-SHA256(post_id:user_id:expires, secret)\n                                 | (TTL: 300s)\n                                 v\n[Next.js / Astro API] --\u003e timingSafeEqual() --\u003e Enable Draft Mode Cookie"
-                     },
-                     {
-                         "repo":  "criticalmaths-stream-suite",
-                         "title":  "Neo-Tech 60 FPS Broadcast Suite",
-                         "subtitle":  "GPU-Accelerated OBS Overlay Studio with Web Audio Synthesis \u0026 Twitch IRC",
-                         "category":  "realtime-ui",
-                         "featured":  false,
-                         "badge":  "60 FPS WebGL/Canvas",
-                         "version":  "v1.1.0",
-                         "language":  "HTML5 / WebAudio",
-                         "stars":  0,
-                         "pushedAt":  "2026-10-22T02:44:53Z",
-                         "repoUrl":  "https://github.com/critmaths/criticalmaths-stream-suite",
-                         "liveUrl":  "https://github.com/critmaths/criticalmaths-stream-suite",
-                         "downloadUrl":  "https://github.com/critmaths/criticalmaths-stream-suite/releases/tag/v1.1.0",
-                         "summary":  "Hardware-accelerated broadcast overlay suite and control center for OBS Studio \u0026 Streamlabs featuring zero-config Twitch IRC WebSockets and procedural Web Audio API sound synthesis.",
-                         "highlights":  [
-                                            "Zero-dependency procedural sci-fi audio cues synthesized in real time via the browser\u0027s native Web Audio API (AudioContext)",
-                                            "Direct Twitch IRC WebSocket client rendering live chat, subscriber badges, and alert triggers without OAuth token complexity",
-                                            "Interactive Master Control Dashboard with live 1080p viewport scaling, theme matrix switching, and 1-click alert simulation"
-                                        ],
-                         "stack":  [
-                                       "HTML5 Canvas",
-                                       "Web Audio API",
-                                       "Twitch IRC WebSocket",
-                                       "CSS3 3D Transforms",
-                                       "OBS Browser Source"
-                                   ],
-                         "blueprint":  "[Twitch IRC WebSocket] --\u003e [Real-Time Chat \u0026 Badge Parser]\n                                  |\n[Master Studio HUD]   --\u003e [60 FPS Canvas Particle \u0026 CSS3 Compositor] --\u003e [Web Audio Synthesizer]"
-                     }
-                 ]
+{
+  "generatedAt": "2026-12-12T15:35:00Z",
+  "profile": {
+    "name": "Scott Forest",
+    "handle": "critmaths",
+    "organization": "Critical Softworks / Intelligent Productions",
+    "role": "Python & Windows Automation Engineer • Custom Desktop/CLI Tools",
+    "location": "North Texas (Remote & Contract Ready)",
+    "email": "critmaths@gmail.com",
+    "githubUrl": "https://github.com/critmaths",
+    "portfolioUrl": "https://critmaths.github.io",
+    "websiteUrl": "https://theintelligenceagency.net"
+  },
+  "flagship": [
+    {
+      "repo": "fontforge-svg-bulk-importer",
+      "title": "FontForge SVG Bulk Importer",
+      "subtitle": "Cross-Platform Python CLI & Tkinter Pipeline for Batch SVG-to-Font Conversion",
+      "category": "python-automation",
+      "featured": true,
+      "badge": "Auditable Python + CI",
+      "version": "v0.3.0",
+      "language": "Python & Tkinter",
+      "stars": 1,
+      "pushedAt": "2026-12-12T15:14:30Z",
+      "repoUrl": "https://github.com/critmaths/fontforge-svg-bulk-importer",
+      "liveUrl": "https://github.com/critmaths/fontforge-svg-bulk-importer/releases/tag/v0.3.0",
+      "downloadUrl": "https://github.com/critmaths/fontforge-svg-bulk-importer/releases/tag/v0.3.0",
+      "summary": "Converts folders of SVG glyph artwork into production TTF, OTF, WOFF, WOFF2, and SFD fonts across Windows, macOS, and Linux. Includes proportional cap-height scaling, outline overlap cleanup, synced OS/2 and hhea vertical metrics, a desktop GUI, and automated tests.",
+      "highlights": [
+        "Proportional cap-height scaling and typographic baseline rules so punctuation, descenders, and space widths stay balanced automatically",
+        "Automated FontForge outline cleanup (removeOverlap, correctDirection, rounding) and synchronized OS/2 + hhea ascent/descent metrics",
+        "Pure-Python unit tests and FontForge integration tests packaged via GitHub Actions release builds"
+      ],
+      "stack": [
+        "Python",
+        "FontForge API",
+        "Tkinter GUI",
+        "SVG / XML",
+        "GitHub Actions CI",
+        "Cross-Platform CLI"
+      ],
+      "blueprint": "[SVG Glyph Folder / Family JSON]\n       |\n       +--> Pure-Python Metrics Engine (SVG Physical Units + Proportional Baseline)\n       +--> FontForge Outline Cleanup (removeOverlap + correctDirection + round)\n       +--> Synced OS/2 + hhea Vertical Metrics --> [TTF / OTF / WOFF / WOFF2 / SFD]"
+    },
+    {
+      "repo": "antigravity-doc-editor",
+      "title": "Antigravity Document Editor",
+      "subtitle": "In-IDE Microsoft Word (.docx) & OpenDocument (.odt) Editor and CLI Converter",
+      "category": "python-automation",
+      "featured": true,
+      "badge": "Document Pipeline",
+      "version": "v1.0.0",
+      "language": "PowerShell & JS",
+      "stars": 2,
+      "pushedAt": "2026-12-09T19:31:07Z",
+      "repoUrl": "https://github.com/critmaths/antigravity-doc-editor",
+      "liveUrl": "https://github.com/critmaths/antigravity-doc-editor",
+      "downloadUrl": "https://github.com/critmaths/antigravity-doc-editor",
+      "summary": "Native IDE extension and PowerShell document pipeline for previewing, WYSIWYG editing, live disk saving, and Markdown conversion of Microsoft Word (.docx) and OpenDocument Text (.odt) files.",
+      "highlights": [
+        "Parses and round-trips .docx and .odt archives cleanly with live local disk saving and typography controls",
+        "Unified PowerShell CLI converter for extracting clean Markdown from Word and OpenDocument workflows",
+        "Zero external cloud dependencies — runs locally for sensitive legal, editorial, and operational documents"
+      ],
+      "stack": [
+        "PowerShell",
+        "JavaScript",
+        "DOCX / ODT",
+        "Markdown Export",
+        "WYSIWYG UI",
+        "CLI Automation"
+      ],
+      "blueprint": "[.docx / .odt File]\n       |\n       +--> Local Converter CLI (PowerShell Archive + XML Pipeline)\n       +--> Interactive WYSIWYG Editor UI <--> Live Disk Save & Markdown Export"
+    },
+    {
+      "repo": "crit-mail-client",
+      "title": "CritMail // Desktop Email Terminal",
+      "subtitle": "Zero-JS Sandboxed, Hardware-Encrypted Desktop Email Client for Windows",
+      "category": "windows-desktop",
+      "featured": true,
+      "badge": "Python Desktop App",
+      "version": "v1.0.0",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-10-21T18:17:43Z",
+      "repoUrl": "https://github.com/CriticalSoftWorks/crit-mail-client",
+      "liveUrl": "https://github.com/critmaths/crit-mail-client-releases/releases/latest",
+      "downloadUrl": "https://github.com/critmaths/crit-mail-client-releases/releases/latest",
+      "summary": "Lightweight desktop email client for Windows engineered in Python with hardware-bound credential storage via Windows DPAPI, AES-256-GCM local payload encryption, and strict zero-JavaScript message rendering.",
+      "highlights": [
+        "Hardware-bound credential protection using Windows DPAPI paired with local AES-256-GCM encrypted message storage",
+        "Strict zero-JS HTML sanitizer and remote tracking-pixel blocking across IMAP4 (993), POP3 (995), and SMTP (465)",
+        "Keyboard-first monospace terminal UI built for rapid triage without browser bloat"
+      ],
+      "stack": [
+        "Python",
+        "Windows DPAPI",
+        "AES-256-GCM",
+        "IMAP4 / SMTP / POP3",
+        "Zero-JS Sanitizer"
+      ],
+      "blueprint": "[Incoming TLS Stream: IMAP4:993 / POP3:995]\n       |\n       +--> Zero-JS HTML Sanitizer & Pixel Blocker\n       +--> Local Vault (AES-256-GCM + Windows DPAPI Key)\n       +--> Monospace Desktop Triage UI"
+    },
+    {
+      "repo": "grid-os",
+      "title": "GRID//OS — Windows Desktop Shell",
+      "subtitle": "Custom Windows Shell, Live PowerShell Runspace & Explorer Memory Trimmer",
+      "category": "windows-desktop",
+      "featured": true,
+      "badge": "Windows / PowerShell",
+      "version": "v2.8",
+      "language": "PowerShell & HTML5",
+      "stars": 1,
+      "pushedAt": "2026-11-16T18:10:30Z",
+      "repoUrl": "https://github.com/critmaths/grid-os",
+      "liveUrl": "https://github.com/critmaths/grid-os",
+      "downloadUrl": "https://github.com/critmaths/grid-os/archive/refs/heads/main.zip",
+      "summary": "Custom Windows desktop environment pairing a local PowerShell HTTP/runspace bridge and Win32 psapi.dll working-set memory trimmer with a GPU-accelerated HTML5 Canvas interface and polymorphic app launcher pods.",
+      "highlights": [
+        "Local PowerShell runspace bridge with cryptographic CSRF token isolation and Windows Sandbox test configuration",
+        "Win32 psapi.dll working-set memory trimming utility for background explorer.exe footprint management",
+        "60 FPS HTML5 Canvas desktop UI with occlusion-aware sleep behavior when foreground apps are maximized"
+      ],
+      "stack": [
+        "PowerShell 5.1+",
+        "Win32 API / psapi.dll",
+        "HTML5 Canvas",
+        "Web Audio API",
+        "Windows Sandbox"
+      ],
+      "blueprint": "[Windows Desktop Surface]\n       |\n       +--> Local PowerShell Bridge (CSRF-Protected Runspace)\n       +--> Win32 psapi.dll Working-Set Trimmer\n       +--> 60 FPS Canvas Launcher Pods & Dissolving Terminal"
+    },
+    {
+      "repo": "criticalmaths-stream-suite",
+      "title": "Neo-Tech 60 FPS Broadcast Suite",
+      "subtitle": "GPU-Accelerated OBS Overlay Studio with Web Audio Synthesis & Twitch IRC",
+      "category": "interactive-web",
+      "featured": false,
+      "badge": "Interactive OBS / Canvas",
+      "version": "v1.1.0",
+      "language": "HTML5 / WebAudio",
+      "stars": 0,
+      "pushedAt": "2026-10-22T02:44:53Z",
+      "repoUrl": "https://github.com/critmaths/criticalmaths-stream-suite",
+      "liveUrl": "https://github.com/critmaths/criticalmaths-stream-suite",
+      "downloadUrl": "https://github.com/critmaths/criticalmaths-stream-suite/releases/tag/v1.1.0",
+      "summary": "Browser-source broadcast overlay suite and control dashboard for OBS Studio and Streamlabs featuring a direct Twitch IRC WebSocket client and procedural Web Audio API sound synthesis.",
+      "highlights": [
+        "Zero-dependency procedural audio cues synthesized in real time via the browser's native Web Audio API",
+        "Direct Twitch IRC WebSocket client rendering live chat, badges, and alert triggers without external SaaS relays",
+        "Interactive control dashboard with 1080p viewport scaling, theme switching, and 1-click alert testing"
+      ],
+      "stack": [
+        "HTML5 Canvas",
+        "Web Audio API",
+        "Twitch IRC WebSocket",
+        "CSS3 Transforms",
+        "OBS Browser Source"
+      ],
+      "blueprint": "[Twitch IRC WebSocket] --> [Real-Time Chat & Badge Parser]\n                                  |\n[Control Dashboard]    --> [60 FPS Canvas Compositor] --> [Web Audio Synthesizer]"
+    },
+    {
+      "repo": "omav-releases",
+      "title": "OmAV Security Suite",
+      "subtitle": "Windows Endpoint Scanner, Maintenance Utility & WireGuard Release Portal",
+      "category": "windows-desktop",
+      "featured": false,
+      "badge": "Closed-Source Beta",
+      "version": "v0.9.0-beta",
+      "language": "Windows Desktop",
+      "stars": 1,
+      "pushedAt": "2026-12-01T00:03:12Z",
+      "repoUrl": "https://github.com/critmaths/omav-releases",
+      "liveUrl": "https://critmaths.github.io/omav-releases/",
+      "downloadUrl": "https://github.com/critmaths/omav-releases/releases",
+      "summary": "Public beta release distribution and manifest portal for a Windows endpoint protection and system maintenance utility (closed-source core — live architecture walkthrough available on client calls).",
+      "highlights": [
+        "Automated release portal and JSON update manifest powering Windows desktop self-updates",
+        "Combines heuristic file scanning, system maintenance cleanup, and WireGuard VPN configuration",
+        "Source walkthroughs and technical demos available directly on engineering discovery calls"
+      ],
+      "stack": [
+        "Windows",
+        "WireGuard",
+        "Release Automation",
+        "Update Manifests",
+        "Endpoint Tooling"
+      ],
+      "blueprint": "[Windows Installer / Update Manifest] --> [Desktop Client] --> [Scanner + Maintenance + WireGuard]"
+    }
+  ]
 }
